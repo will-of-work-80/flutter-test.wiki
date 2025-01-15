@@ -63,7 +63,7 @@ https://zenn.dev/kazutxt/books/flutter_practice_introduction/viewer/06_chapter1_
  
 コードエディターはVSCodeが利用可能で設定がほとんど要らなかったのが嬉しいかった。流石神アプリ
  
-他参考サイト
+### 他参考サイト
 
 Flutterの公式ドキュメント：https://docs.flutter.dev/
 
